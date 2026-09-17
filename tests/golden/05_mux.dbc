@@ -1,0 +1,13 @@
+VERSION ""
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 1024 MuxMsg: 8 Vector__XXX
+ SG_ Sel M : 0|4@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ Always : 4|8@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ MuxA m1 : 24|8@1+ (0.5,0.0) [0|1] "u" Vector__XXX
+ SG_ MuxB1 m2 : 24|8@1+ (2.0,0.0) [0|1] "u" Vector__XXX
+ SG_ MuxB2 m2 : 32|8@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ MuxC m3 : 24|16@1- (0.1,0.0) [0|1] "u" Vector__XXX

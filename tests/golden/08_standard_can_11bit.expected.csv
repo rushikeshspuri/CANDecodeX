@@ -1,0 +1,3 @@
+Timestamp,CAN_ID,Message,Signal,RawValue,DecodedValue,Unit
+0.001000,0x7e0,Req,A,65,65.00,u
+0.002000,0x7e8,Resp,A,66,66.00,u

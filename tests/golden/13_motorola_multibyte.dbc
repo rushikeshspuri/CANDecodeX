@@ -1,0 +1,12 @@
+VERSION ""
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 848 Mixed: 8 Vector__XXX
+ SG_ LE8 : 0|8@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE16 : 16|16@1+ (0.5,0.0) [0|1] "u" Vector__XXX
+ SG_ MEMultibyte : 7|24@0+ (0.001,0.0) [0|1] "u" Vector__XXX
+ SG_ MESigned : 55|9@0- (0.5,-100.0) [0|1] "u" Vector__XXX
+ SG_ ME16_high : 47|16@0+ (1.0,0.0) [0|1] "u" Vector__XXX

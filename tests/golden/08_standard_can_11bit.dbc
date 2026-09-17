@@ -1,0 +1,10 @@
+VERSION ""
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 2016 Req: 8 Vector__XXX
+ SG_ A : 0|8@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+BO_ 2024 Resp: 8 Vector__XXX
+ SG_ A : 0|8@1+ (1.0,0.0) [0|1] "u" Vector__XXX

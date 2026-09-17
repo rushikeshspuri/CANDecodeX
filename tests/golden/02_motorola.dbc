@@ -1,0 +1,13 @@
+VERSION ""
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 512 MotorolaMsg: 8 Vector__XXX
+ SG_ BE1 : 7|8@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE16 : 7|16@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE12_cross : 39|12@0+ (0.25,5.0) [0|1] "u" Vector__XXX
+ SG_ BE24 : 15|24@0+ (0.001,0.0) [0|1] "u" Vector__XXX
+ SG_ BES7_mid : 55|7@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE_signed : 55|9@0- (0.5,-100.0) [0|1] "u" Vector__XXX

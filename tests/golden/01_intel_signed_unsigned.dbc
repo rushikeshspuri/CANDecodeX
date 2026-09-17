@@ -1,0 +1,13 @@
+VERSION ""
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 256 IntelMsg: 8 Vector__XXX
+ SG_ U8 : 0|8@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ S8 : 8|8@1- (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ U16s : 16|16@1+ (0.01,0.0) [0|1] "u" Vector__XXX
+ SG_ S12 : 32|12@1- (0.5,-10.0) [0|1] "u" Vector__XXX
+ SG_ U1 : 44|1@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ S16 : 45|16@1- (0.1,100.0) [0|1] "u" Vector__XXX

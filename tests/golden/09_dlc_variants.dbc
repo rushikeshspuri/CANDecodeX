@@ -1,0 +1,8 @@
+VERSION ""
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 1792 DlcMsg: 8 Vector__XXX
+ SG_ S : 0|8@1+ (1.0,0.0) [0|1] "u" Vector__XXX

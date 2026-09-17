@@ -1,0 +1,9 @@
+VERSION ""
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 256 AsciiMsg: 8 Vector__XXX
+ SG_ A : 0|8@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ B : 8|8@1+ (1.0,0.0) [0|1] "u" Vector__XXX

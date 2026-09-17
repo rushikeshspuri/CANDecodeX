@@ -1,0 +1,6 @@
+Timestamp,CAN_ID,Message,Signal,RawValue,DecodedValue,Unit
+0.001000,0x600,ScaleMsg,NFac,10,-10.00,u
+0.001000,0x600,ScaleMsg,NOff,255,155.00,u
+0.001000,0x600,ScaleMsg,Both,128,-39.00,u
+0.001000,0x600,ScaleMsg,ZeroFactor,100,7.00,u
+0.001000,0x600,ScaleMsg,BigVal,4294967295,4294967295.00,u

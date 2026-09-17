@@ -1,0 +1,6 @@
+Timestamp,CAN_ID,Message,Signal,RawValue,DecodedValue,Unit
+1.001000,0x700,DlcMsg,S,171,171.00,u
+2.001000,0x700,DlcMsg,S,172,172.00,u
+4.001000,0x700,DlcMsg,S,174,174.00,u
+8.001000,0x700,DlcMsg,S,178,178.00,u
+0.010000,0x700,DlcMsg,S,90,90.00,u

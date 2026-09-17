@@ -1,0 +1,5 @@
+date Wed Jan 01 00:00:00 2020
+Begin Triggerblock Wed Jan 01 00:00:00 2020
+0.001000 1 0x300 Rx d 8 FF FF FF FF FF FF FF FF
+0.002000 1 0x300 Rx d 8 01 23 45 67 89 AB CD EF
+End Triggerblock

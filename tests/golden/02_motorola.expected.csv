@@ -1,0 +1,13 @@
+Timestamp,CAN_ID,Message,Signal,RawValue,DecodedValue,Unit
+0.001000,0x200,MotorolaMsg,BE1,18,18.00,u
+0.001000,0x200,MotorolaMsg,BE16,4660,4660.00,u
+0.001000,0x200,MotorolaMsg,BE12_cross,2475,623.75,u
+0.001000,0x200,MotorolaMsg,BE24,3430008,3430.01,u
+0.001000,0x200,MotorolaMsg,BES7_mid,111,111.00,u
+0.001000,0x200,MotorolaMsg,BE_signed,-67,-133.50,u
+0.002000,0x200,MotorolaMsg,BE1,255,255.00,u
+0.002000,0x200,MotorolaMsg,BE16,65534,65534.00,u
+0.002000,0x200,MotorolaMsg,BE12_cross,2047,516.75,u
+0.002000,0x200,MotorolaMsg,BE24,16646145,16646.15,u
+0.002000,0x200,MotorolaMsg,BES7_mid,112,112.00,u
+0.002000,0x200,MotorolaMsg,BE_signed,-64,-132.00,u

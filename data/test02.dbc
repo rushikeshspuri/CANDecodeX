@@ -1,0 +1,44 @@
+VERSION ""
+
+BS_:
+
+BU_: Tester
+
+BO_ 1169 Msg0: 4 Tester
+ SG_ Sig0 : 0|4@1- (0.5,-50) [0|1] "rpm" Vector__XXX
+ SG_ Sig1 : 4|16@1- (0.1,0) [0|1] "degC" Vector__XXX
+
+BO_ 1509 Msg1: 8 Tester
+ SG_ Sig0 : 0|12@1- (0.01,-10) [0|1] "degC" Vector__XXX
+
+BO_ 628 Msg2: 4 Tester
+ SG_ Sig0 : 0|8@1- (0.1,100) [0|1] "km/h" Vector__XXX
+ SG_ Sig1 : 8|1@1- (0.1,100) [0|1] "degC" Vector__XXX
+ SG_ Sig2 : 9|1@1- (1,-10) [0|1] "degC" Vector__XXX
+ SG_ Sig3 : 10|16@1- (0.1,100) [0|1] "km/h" Vector__XXX
+ SG_ Sig4 : 26|4@1- (0.5,100) [0|1] "degC" Vector__XXX
+
+BO_ 595 Msg3: 4 Tester
+ SG_ Sig0 : 0|12@1- (2,-50) [0|1] "degC" Vector__XXX
+ SG_ Sig1 : 12|12@1- (0.5,100) [0|1] "degC" Vector__XXX
+
+BO_ 588 Msg4: 4 Tester
+ SG_ Sig0 : 0|12@1- (0.1,-50) [0|1] "km/h" Vector__XXX
+ SG_ Sig1 : 12|1@1- (1,100) [0|1] "degC" Vector__XXX
+ SG_ Sig2 : 13|8@1- (2,-50) [0|1] "rpm" Vector__XXX
+ SG_ Sig3 : 21|1@1- (2,0) [0|1] "degC" Vector__XXX
+
+BO_ 480 Msg5: 4 Tester
+ SG_ Sig0 : 0|4@1- (1,100) [0|1] "km/h" Vector__XXX
+ SG_ Sig1 : 4|8@1- (0.1,-50) [0|1] "km/h" Vector__XXX
+ SG_ Sig2 : 12|8@1- (0.01,100) [0|1] "rpm" Vector__XXX
+ SG_ Sig3 : 20|1@1- (0.01,-10) [0|1] "degC" Vector__XXX
+
+BO_ 1777 Msg6: 8 Tester
+ SG_ Sig0 : 0|8@1- (2,-50) [0|1] "km/h" Vector__XXX
+
+BO_ 1253 Msg7: 8 Tester
+ SG_ Sig0 : 0|16@1- (0.1,-50) [0|1] "rpm" Vector__XXX
+ SG_ Sig1 : 16|1@1- (2,100) [0|1] "km/h" Vector__XXX
+ SG_ Sig2 : 17|12@1- (2,-10) [0|1] "degC" Vector__XXX
+

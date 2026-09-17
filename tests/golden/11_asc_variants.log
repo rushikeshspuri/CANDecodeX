@@ -1,0 +1,11 @@
+date Thu Jan 02 03:04:05 2020
+Begin Triggerblock Thu Jan 02 03:04:05 2020
+; comment line that should be ignored
+
+
+  0.001000  2  100 Rx d 8 12 34 56 78 9A BC DE F0   ; trailing comment
+0.002000 1 0x100 Tx d 8 00 11 22 33 44 55 66 77
+0.003000 1 00000100x Rx d 8 FF EE DD CC BB AA 99 88
+0.004000 1 100 RX d 8 01 02 03 04 05 06 07 08
+0.005000 1 100 Rx r 8 00 00 00 00 00 00 00 00
+End Triggerblock

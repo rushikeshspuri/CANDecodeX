@@ -1,0 +1,12 @@
+VERSION ""
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 1536 ScaleMsg: 8 Vector__XXX
+ SG_ NFac : 0|8@1+ (-1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ NOff : 8|8@1+ (1.0,-100.0) [0|1] "u" Vector__XXX
+ SG_ Both : 16|8@1+ (-0.5,25.0) [0|1] "u" Vector__XXX
+ SG_ ZeroFactor : 24|8@1+ (0.0,7.0) [0|1] "u" Vector__XXX
+ SG_ BigVal : 32|32@1+ (1.0,0.0) [0|1] "u" Vector__XXX

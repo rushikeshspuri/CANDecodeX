@@ -1,0 +1,12 @@
+VERSION ""
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 419361024 ECM1: 8 Vector__XXX
+ SG_ EngSpeed : 0|16@1+ (0.125,0.0) [0|1] "u" Vector__XXX
+ SG_ EngTemp : 16|8@1+ (1.0,-40.0) [0|1] "u" Vector__XXX
+BO_ 419361280 ECM2: 8 Vector__XXX
+ SG_ EngSpeed : 0|16@1+ (0.125,0.0) [0|1] "u" Vector__XXX
+ SG_ EngTemp : 16|8@1+ (1.0,-40.0) [0|1] "u" Vector__XXX

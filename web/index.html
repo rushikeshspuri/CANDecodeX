@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CAN Decoder UI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>CAN Decoder</h1>
+  <p class="subtitle">Choose a DBC file and an ASC log, then decode.</p>
+
+  <div id="conn-status"></div>
+
+  <form id="decode-form">
+
+    <div class="field">
+      <label for="dbc-input">1. DBC file</label>
+      <input type="file" id="dbc-input" accept=".dbc" required>
+    </div>
+
+    <div class="field">
+      <label for="asc-input">2. ASC file</label>
+      <input type="file" id="asc-input" accept=".asc" required>
+    </div>
+
+    <button type="submit" id="decode-btn">Decode</button>
+  </form>
+
+  <p id="status"></p>
+
+  <div id="summary-box" class="hidden">
+    <h2>Run summary</h2>
+    <pre id="summary-text"></pre>
+  </div>
+
+  <div id="results-box" class="hidden">
+    <div class="results-header">
+      <h2>Decoded output</h2>
+      <button id="download-btn">Download CSV</button>
+    </div>
+    <div class="table-scroll">
+      <table id="results-table"></table>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

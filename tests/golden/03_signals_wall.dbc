@@ -1,0 +1,24 @@
+VERSION ""
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 768 LenMsg: 8 Vector__XXX
+ SG_ LE1 : 0|1@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE2 : 1|2@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE3 : 3|3@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE4 : 6|4@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE5 : 10|5@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE6 : 15|6@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE7 : 21|7@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE8 : 28|8@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE9 : 36|9@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE12 : 45|12@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE15 : 57|15@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE16 : 72|16@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE17 : 88|17@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE24 : 105|24@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE32 : 129|32@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE48 : 161|48@1+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ LE64 : 209|64@1+ (1.0,0.0) [0|1] "u" Vector__XXX

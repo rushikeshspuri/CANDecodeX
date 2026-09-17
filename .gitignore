@@ -1,0 +1,8 @@
+build/
+*.o
+*.obj
+*.exe
+can_decoder
+can_decoder_tests
+output/
+output.csv

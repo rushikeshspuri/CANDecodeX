@@ -1,0 +1,13 @@
+Timestamp,CAN_ID,Message,Signal,RawValue,DecodedValue,Unit
+0.001000,0x100,IntelMsg,U8,255,255.00,u
+0.001000,0x100,IntelMsg,S8,-128,-128.00,u
+0.001000,0x100,IntelMsg,U16s,500,5.00,u
+0.001000,0x100,IntelMsg,S12,15,-2.50,u
+0.001000,0x100,IntelMsg,U1,0,0.00,u
+0.001000,0x100,IntelMsg,S16,-32,96.80,u
+0.002000,0x100,IntelMsg,U8,1,1.00,u
+0.002000,0x100,IntelMsg,S8,127,127.00,u
+0.002000,0x100,IntelMsg,U16s,0,0.00,u
+0.002000,0x100,IntelMsg,S12,-1912,-966.00,u
+0.002000,0x100,IntelMsg,U1,0,0.00,u
+0.002000,0x100,IntelMsg,S16,-28256,-2725.60,u

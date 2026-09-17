@@ -1,0 +1,18 @@
+VERSION ""
+
+BS_:
+
+BU_: Vector__XXX
+
+BO_ 769 LenMsgBE: 8 Vector__XXX
+ SG_ BE1 : 32|1@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE2 : 31|2@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE4 : 30|4@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE7 : 29|7@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE8 : 28|8@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE9 : 28|9@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE12 : 26|12@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE15 : 25|15@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE16 : 24|16@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE24 : 20|24@0+ (1.0,0.0) [0|1] "u" Vector__XXX
+ SG_ BE32 : 16|32@0+ (1.0,0.0) [0|1] "u" Vector__XXX

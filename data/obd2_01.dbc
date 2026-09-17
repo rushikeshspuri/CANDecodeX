@@ -1,0 +1,10 @@
+VERSION ""
+
+BS_:
+
+BU_: Tester
+
+BO_ 2024 OBD_Resp_0: 8 Tester
+ SG_ VehicleSpeed : 24|8@1+ (1.0,0.0) [0|1] "km/h" Vector__XXX
+ SG_ EngineRPM : 32|16@1+ (0.25,0.0) [0|1] "rpm" Vector__XXX
+

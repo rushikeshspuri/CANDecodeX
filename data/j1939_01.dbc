@@ -1,0 +1,26 @@
+VERSION ""
+
+BS_:
+
+BU_: Tester
+
+BO_ 419202083 J1939_PGN64644: 8 Tester
+ SG_ EngineSpeed : 0|16@1+ (0.125,0.0) [0|1] "rpm" Vector__XXX
+ SG_ EngineTemperature : 16|8@1+ (1.0,-40) [0|1] "degC" Vector__XXX
+
+BO_ 418638167 J1939_PGN62441: 8 Tester
+ SG_ EngineSpeed : 0|16@1+ (0.125,0.0) [0|1] "rpm" Vector__XXX
+ SG_ EngineTemperature : 16|8@1+ (1.0,-40) [0|1] "degC" Vector__XXX
+
+BO_ 418961608 J1939_PGN63704: 8 Tester
+ SG_ EngineSpeed : 0|16@1+ (0.125,0.0) [0|1] "rpm" Vector__XXX
+ SG_ EngineTemperature : 16|8@1+ (1.0,-40) [0|1] "degC" Vector__XXX
+
+BO_ 418565541 J1939_PGN62157: 8 Tester
+ SG_ EngineSpeed : 0|16@1+ (0.125,0.0) [0|1] "rpm" Vector__XXX
+ SG_ EngineTemperature : 16|8@1+ (1.0,-40) [0|1] "degC" Vector__XXX
+
+BO_ 418921361 J1939_PGN63547: 8 Tester
+ SG_ EngineSpeed : 0|16@1+ (0.125,0.0) [0|1] "rpm" Vector__XXX
+ SG_ EngineTemperature : 16|8@1+ (1.0,-40) [0|1] "degC" Vector__XXX
+

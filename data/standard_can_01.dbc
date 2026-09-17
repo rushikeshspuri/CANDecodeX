@@ -1,0 +1,12 @@
+VERSION ""
+
+BS_:
+
+BU_: Tester
+
+BO_ 257 VehicleData: 8 Tester
+ SG_ SignalA : 0|3@1+ (1.0,0.0) [0|1] "" Vector__XXX
+ SG_ SignalB : 3|5@1+ (1.0,0.0) [0|1] "" Vector__XXX
+ SG_ SignalC : 8|12@1+ (1.0,0.0) [0|1] "" Vector__XXX
+ SG_ SignalD : 20|12@1- (1.0,0.0) [0|1] "" Vector__XXX
+
