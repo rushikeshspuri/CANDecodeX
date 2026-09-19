@@ -10,6 +10,11 @@
 
 ---
 
+## Demo
+
+https://github.com/user-attachments/assets/107fc195-5cc9-4b93-baa7-4c792e69c8a4
+
+
 ## 📌 What is CANDecoder?
 
 CANDecoder converts raw CAN bus data from an **ASC log file** into meaningful physical values using a **DBC database file**.
